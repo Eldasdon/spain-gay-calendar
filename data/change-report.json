@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-12T15:45:16.317Z",
+  "checkedAt": "2026-11-16T16:43:35.112Z",
   "sourcesChecked": 31,
   "changesDetected": [
     {
@@ -8,7 +8,15 @@
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-11-12T15:44:50.245Z"
+      "detectedAt": "2026-11-16T16:43:07.179Z"
+    },
+    {
+      "url": "https://www.gaytravel4u.com/event/madrid-leather-weekend/",
+      "label": "Mr Leather Spain",
+      "refIds": [
+        "evento:mr-leather-spain-2026"
+      ],
+      "detectedAt": "2026-11-16T16:43:07.610Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -18,15 +26,31 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-11-12T15:44:51.952Z"
+      "detectedAt": "2026-11-16T16:43:08.759Z"
     },
     {
-      "url": "https://madrid.gaycities.com/bars?neighborhood=chueca&type=cruising",
-      "label": "NAKED",
+      "url": "https://www.winterpride.com/",
+      "label": "WinterPride Maspalomas",
       "refIds": [
-        "bar:naked-madrid"
+        "evento:winterpride-maspalomas-2026"
       ],
-      "detectedAt": "2026-11-12T15:45:07.765Z"
+      "detectedAt": "2026-11-16T16:43:15.875Z"
+    },
+    {
+      "url": "https://www.gaytravel4u.com/event/daddy-week-torremolinos/",
+      "label": "Daddy Week Torremolinos",
+      "refIds": [
+        "evento:daddy-week-torremolinos-2026"
+      ],
+      "detectedAt": "2026-11-16T16:43:18.689Z"
+    },
+    {
+      "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
+      "label": "Secrets",
+      "refIds": [
+        "bar:secrets-madrid"
+      ],
+      "detectedAt": "2026-11-16T16:43:31.767Z"
     }
   ],
   "errors": [
