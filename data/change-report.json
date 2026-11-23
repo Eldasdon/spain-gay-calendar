@@ -1,22 +1,14 @@
 {
-  "checkedAt": "2026-11-19T16:16:19.361Z",
+  "checkedAt": "2026-11-23T18:57:30.732Z",
   "sourcesChecked": 31,
   "changesDetected": [
-    {
-      "url": "https://madbear.org/en/madbear-madrid",
-      "label": "Mad Bear Madrid",
-      "refIds": [
-        "evento:mad-bear-madrid-2026"
-      ],
-      "detectedAt": "2026-11-19T16:15:47.073Z"
-    },
     {
       "url": "https://strong.madrid/",
       "label": "Morbo Y Duro — Strong Pride Madrid",
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-11-19T16:15:49.922Z"
+      "detectedAt": "2026-11-23T18:57:06.765Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -26,7 +18,7 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-11-19T16:15:51.425Z"
+      "detectedAt": "2026-11-23T18:57:09.725Z"
     },
     {
       "url": "https://www.winterpride.com/",
@@ -34,23 +26,15 @@
       "refIds": [
         "evento:winterpride-maspalomas-2026"
       ],
-      "detectedAt": "2026-11-19T16:15:55.630Z"
+      "detectedAt": "2026-11-23T18:57:16.016Z"
     },
     {
-      "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
-      "label": "Secrets",
+      "url": "https://firewoodbarmadrid.com/",
+      "label": "Firewood",
       "refIds": [
-        "bar:secrets-madrid"
+        "bar:firewood-madrid"
       ],
-      "detectedAt": "2026-11-19T16:16:16.220Z"
-    },
-    {
-      "url": "https://locobongo.es/torremolinos/",
-      "label": "Loco Bongo Torremolinos",
-      "refIds": [
-        "bar:loco-bongo-torremolinos"
-      ],
-      "detectedAt": "2026-11-19T16:16:19.361Z"
+      "detectedAt": "2026-11-23T18:57:27.211Z"
     }
   ],
   "errors": [
