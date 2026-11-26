@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T18:57:30.732Z",
+  "checkedAt": "2026-11-26T17:30:42.270Z",
   "sourcesChecked": 31,
   "changesDetected": [
     {
@@ -8,7 +8,15 @@
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-11-23T18:57:06.765Z"
+      "detectedAt": "2026-11-26T17:30:09.926Z"
+    },
+    {
+      "url": "https://www.gaytravel4u.com/event/madrid-leather-weekend/",
+      "label": "Mr Leather Spain",
+      "refIds": [
+        "evento:mr-leather-spain-2026"
+      ],
+      "detectedAt": "2026-11-26T17:30:10.609Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -18,7 +26,7 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-11-23T18:57:09.725Z"
+      "detectedAt": "2026-11-26T17:30:12.007Z"
     },
     {
       "url": "https://www.winterpride.com/",
@@ -26,15 +34,31 @@
       "refIds": [
         "evento:winterpride-maspalomas-2026"
       ],
-      "detectedAt": "2026-11-23T18:57:16.016Z"
+      "detectedAt": "2026-11-26T17:30:20.839Z"
     },
     {
-      "url": "https://firewoodbarmadrid.com/",
-      "label": "Firewood",
+      "url": "https://madrid.gaycities.com/bars?neighborhood=chueca&type=cruising",
+      "label": "NAKED",
       "refIds": [
-        "bar:firewood-madrid"
+        "bar:naked-madrid"
       ],
-      "detectedAt": "2026-11-23T18:57:27.211Z"
+      "detectedAt": "2026-11-26T17:30:31.959Z"
+    },
+    {
+      "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
+      "label": "Secrets",
+      "refIds": [
+        "bar:secrets-madrid"
+      ],
+      "detectedAt": "2026-11-26T17:30:38.708Z"
+    },
+    {
+      "url": "https://locobongo.es/torremolinos/",
+      "label": "Loco Bongo Torremolinos",
+      "refIds": [
+        "bar:loco-bongo-torremolinos"
+      ],
+      "detectedAt": "2026-11-26T17:30:42.270Z"
     }
   ],
   "errors": [
