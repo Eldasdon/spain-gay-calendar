@@ -1,14 +1,22 @@
 {
-  "checkedAt": "2026-11-26T17:30:42.270Z",
+  "checkedAt": "2026-11-30T19:55:52.477Z",
   "sourcesChecked": 31,
   "changesDetected": [
+    {
+      "url": "https://madbear.org/en/madbear-madrid",
+      "label": "Mad Bear Madrid",
+      "refIds": [
+        "evento:mad-bear-madrid-2026"
+      ],
+      "detectedAt": "2026-11-30T19:55:17.559Z"
+    },
     {
       "url": "https://strong.madrid/",
       "label": "Morbo Y Duro — Strong Pride Madrid",
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-11-26T17:30:09.926Z"
+      "detectedAt": "2026-11-30T19:55:20.767Z"
     },
     {
       "url": "https://www.gaytravel4u.com/event/madrid-leather-weekend/",
@@ -16,7 +24,7 @@
       "refIds": [
         "evento:mr-leather-spain-2026"
       ],
-      "detectedAt": "2026-11-26T17:30:10.609Z"
+      "detectedAt": "2026-11-30T19:55:21.185Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -26,7 +34,7 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-11-26T17:30:12.007Z"
+      "detectedAt": "2026-11-30T19:55:22.718Z"
     },
     {
       "url": "https://www.winterpride.com/",
@@ -34,15 +42,23 @@
       "refIds": [
         "evento:winterpride-maspalomas-2026"
       ],
-      "detectedAt": "2026-11-26T17:30:20.839Z"
+      "detectedAt": "2026-11-30T19:55:30.455Z"
     },
     {
-      "url": "https://madrid.gaycities.com/bars?neighborhood=chueca&type=cruising",
-      "label": "NAKED",
+      "url": "https://www.gaytravel4u.com/event/daddy-week-torremolinos/",
+      "label": "Daddy Week Torremolinos",
       "refIds": [
-        "bar:naked-madrid"
+        "evento:daddy-week-torremolinos-2026"
       ],
-      "detectedAt": "2026-11-26T17:30:31.959Z"
+      "detectedAt": "2026-11-30T19:55:35.127Z"
+    },
+    {
+      "url": "https://firewoodbarmadrid.com/",
+      "label": "Firewood",
+      "refIds": [
+        "bar:firewood-madrid"
+      ],
+      "detectedAt": "2026-11-30T19:55:47.392Z"
     },
     {
       "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
@@ -50,7 +66,7 @@
       "refIds": [
         "bar:secrets-madrid"
       ],
-      "detectedAt": "2026-11-26T17:30:38.708Z"
+      "detectedAt": "2026-11-30T19:55:48.881Z"
     },
     {
       "url": "https://locobongo.es/torremolinos/",
@@ -58,7 +74,7 @@
       "refIds": [
         "bar:loco-bongo-torremolinos"
       ],
-      "detectedAt": "2026-11-26T17:30:42.270Z"
+      "detectedAt": "2026-11-30T19:55:52.477Z"
     }
   ],
   "errors": [
@@ -68,6 +84,15 @@
       "error": "Error: HTTP 403",
       "refIds": [
         "evento:sitges-bears-week-2026"
+      ]
+    },
+    {
+      "url": "https://www.instagram.com/sleazymadrid/",
+      "label": "Sleazy Madrid (edición 25 aniversario)",
+      "error": "Error: HTTP 429",
+      "refIds": [
+        "evento:sleazy-madrid-2026-spring",
+        "evento:sleazy-madrid-2026-winter"
       ]
     },
     {
