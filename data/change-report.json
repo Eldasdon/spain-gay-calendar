@@ -1,39 +1,14 @@
 {
-  "checkedAt": "2026-12-07T20:28:58.935Z",
+  "checkedAt": "2026-12-10T23:44:16.924Z",
   "sourcesChecked": 31,
   "changesDetected": [
-    {
-      "url": "https://madbear.org/en/madbear-madrid",
-      "label": "Mad Bear Madrid",
-      "refIds": [
-        "evento:mad-bear-madrid-2026"
-      ],
-      "detectedAt": "2026-12-07T20:28:36.427Z"
-    },
-    {
-      "url": "https://www.instagram.com/sleazymadrid/",
-      "label": "Sleazy Madrid (edición 25 aniversario)",
-      "refIds": [
-        "evento:sleazy-madrid-2026-spring",
-        "evento:sleazy-madrid-2026-winter"
-      ],
-      "detectedAt": "2026-12-07T20:28:37.144Z"
-    },
     {
       "url": "https://strong.madrid/",
       "label": "Morbo Y Duro — Strong Pride Madrid",
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-12-07T20:28:38.087Z"
-    },
-    {
-      "url": "https://www.gaytravel4u.com/event/madrid-leather-weekend/",
-      "label": "Mr Leather Spain",
-      "refIds": [
-        "evento:mr-leather-spain-2026"
-      ],
-      "detectedAt": "2026-12-07T20:28:38.473Z"
+      "detectedAt": "2026-12-10T23:43:51.591Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -43,23 +18,7 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-12-07T20:28:39.630Z"
-    },
-    {
-      "url": "https://madbear.org/en/madbear-beach-torremolinos",
-      "label": "Mad.Bear Beach Torremolinos",
-      "refIds": [
-        "evento:madbear-beach-torremolinos-2026"
-      ],
-      "detectedAt": "2026-12-07T20:28:47.128Z"
-    },
-    {
-      "url": "https://www.gaytravel4u.com/event/daddy-week-torremolinos/",
-      "label": "Daddy Week Torremolinos",
-      "refIds": [
-        "evento:daddy-week-torremolinos-2026"
-      ],
-      "detectedAt": "2026-12-07T20:28:47.482Z"
+      "detectedAt": "2026-12-10T23:43:53.293Z"
     },
     {
       "url": "https://madbear.org/en/valencia",
@@ -67,7 +26,7 @@
       "refIds": [
         "evento:madbear-valencia-2026"
       ],
-      "detectedAt": "2026-12-07T20:28:47.987Z"
+      "detectedAt": "2026-12-10T23:44:04.478Z"
     },
     {
       "url": "https://www.esmadrid.com/en/nightlife/bears-bar",
@@ -75,15 +34,15 @@
       "refIds": [
         "bar:bears-bar-madrid"
       ],
-      "detectedAt": "2026-12-07T20:28:49.182Z"
+      "detectedAt": "2026-12-10T23:44:05.912Z"
     },
     {
-      "url": "https://locobongo.es/torremolinos/",
-      "label": "Loco Bongo Torremolinos",
+      "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
+      "label": "Secrets",
       "refIds": [
-        "bar:loco-bongo-torremolinos"
+        "bar:secrets-madrid"
       ],
-      "detectedAt": "2026-12-07T20:28:58.935Z"
+      "detectedAt": "2026-12-10T23:44:12.786Z"
     }
   ],
   "errors": [
