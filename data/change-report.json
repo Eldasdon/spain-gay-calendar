@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T23:44:16.924Z",
+  "checkedAt": "2026-12-15T03:09:07.391Z",
   "sourcesChecked": 31,
   "changesDetected": [
     {
@@ -8,7 +8,7 @@
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-12-10T23:43:51.591Z"
+      "detectedAt": "2026-12-15T03:08:44.680Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -18,7 +18,15 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-12-10T23:43:53.293Z"
+      "detectedAt": "2026-12-15T03:08:46.405Z"
+    },
+    {
+      "url": "https://madbear.org/en/madbear-beach-torremolinos",
+      "label": "Mad.Bear Beach Torremolinos",
+      "refIds": [
+        "evento:madbear-beach-torremolinos-2026"
+      ],
+      "detectedAt": "2026-12-15T03:08:54.648Z"
     },
     {
       "url": "https://madbear.org/en/valencia",
@@ -26,15 +34,7 @@
       "refIds": [
         "evento:madbear-valencia-2026"
       ],
-      "detectedAt": "2026-12-10T23:44:04.478Z"
-    },
-    {
-      "url": "https://www.esmadrid.com/en/nightlife/bears-bar",
-      "label": "Bears Bar",
-      "refIds": [
-        "bar:bears-bar-madrid"
-      ],
-      "detectedAt": "2026-12-10T23:44:05.912Z"
+      "detectedAt": "2026-12-15T03:08:56.813Z"
     },
     {
       "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
@@ -42,7 +42,15 @@
       "refIds": [
         "bar:secrets-madrid"
       ],
-      "detectedAt": "2026-12-10T23:44:12.786Z"
+      "detectedAt": "2026-12-15T03:09:04.070Z"
+    },
+    {
+      "url": "https://locobongo.es/torremolinos/",
+      "label": "Loco Bongo Torremolinos",
+      "refIds": [
+        "bar:loco-bongo-torremolinos"
+      ],
+      "detectedAt": "2026-12-15T03:09:07.391Z"
     }
   ],
   "errors": [
