@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T03:09:07.391Z",
+  "checkedAt": "2026-12-17T13:57:46.246Z",
   "sourcesChecked": 31,
   "changesDetected": [
     {
@@ -8,7 +8,15 @@
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-12-15T03:08:44.680Z"
+      "detectedAt": "2026-12-17T13:57:22.638Z"
+    },
+    {
+      "url": "https://www.gaytravel4u.com/event/madrid-leather-weekend/",
+      "label": "Mr Leather Spain",
+      "refIds": [
+        "evento:mr-leather-spain-2026"
+      ],
+      "detectedAt": "2026-12-17T13:57:23.066Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -18,23 +26,15 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-12-15T03:08:46.405Z"
+      "detectedAt": "2026-12-17T13:57:24.737Z"
     },
     {
-      "url": "https://madbear.org/en/madbear-beach-torremolinos",
-      "label": "Mad.Bear Beach Torremolinos",
+      "url": "https://www.gaytravel4u.com/event/daddy-week-torremolinos/",
+      "label": "Daddy Week Torremolinos",
       "refIds": [
-        "evento:madbear-beach-torremolinos-2026"
+        "evento:daddy-week-torremolinos-2026"
       ],
-      "detectedAt": "2026-12-15T03:08:54.648Z"
-    },
-    {
-      "url": "https://madbear.org/en/valencia",
-      "label": "Mad.Bear Valencia",
-      "refIds": [
-        "evento:madbear-valencia-2026"
-      ],
-      "detectedAt": "2026-12-15T03:08:56.813Z"
+      "detectedAt": "2026-12-17T13:57:34.468Z"
     },
     {
       "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
@@ -42,7 +42,7 @@
       "refIds": [
         "bar:secrets-madrid"
       ],
-      "detectedAt": "2026-12-15T03:09:04.070Z"
+      "detectedAt": "2026-12-17T13:57:43.036Z"
     },
     {
       "url": "https://locobongo.es/torremolinos/",
@@ -50,7 +50,7 @@
       "refIds": [
         "bar:loco-bongo-torremolinos"
       ],
-      "detectedAt": "2026-12-15T03:09:07.391Z"
+      "detectedAt": "2026-12-17T13:57:46.246Z"
     }
   ],
   "errors": [
