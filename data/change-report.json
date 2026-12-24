@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T16:35:22.866Z",
+  "checkedAt": "2026-12-24T14:37:42.538Z",
   "sourcesChecked": 31,
   "changesDetected": [
     {
@@ -8,7 +8,7 @@
       "refIds": [
         "evento:morbo-y-duro-julio-2026"
       ],
-      "detectedAt": "2026-12-21T16:35:00.728Z"
+      "detectedAt": "2026-12-24T14:37:20.598Z"
     },
     {
       "url": "https://t.me/s/strongtheclub",
@@ -18,7 +18,7 @@
         "evento:odarko-strong-2026-09-18",
         "watch:https://t.me/s/strongtheclub"
       ],
-      "detectedAt": "2026-12-21T16:35:04.620Z"
+      "detectedAt": "2026-12-24T14:37:22.205Z"
     },
     {
       "url": "https://bearcarnival.com/",
@@ -26,7 +26,7 @@
       "refIds": [
         "evento:bear-carnival-maspalomas-2026"
       ],
-      "detectedAt": "2026-12-21T16:35:07.063Z"
+      "detectedAt": "2026-12-24T14:37:24.152Z"
     },
     {
       "url": "https://www.maspalomaspride.com/",
@@ -34,15 +34,7 @@
       "refIds": [
         "evento:maspalomas-pride-2026"
       ],
-      "detectedAt": "2026-12-21T16:35:08.121Z"
-    },
-    {
-      "url": "https://bearsnaturistas.com/",
-      "label": "Bears Naturistas Vera Playa",
-      "refIds": [
-        "evento:bears-naturistas-vera-2026"
-      ],
-      "detectedAt": "2026-12-21T16:35:12.610Z"
+      "detectedAt": "2026-12-24T14:37:26.548Z"
     },
     {
       "url": "https://firewoodbarmadrid.com/",
@@ -50,7 +42,7 @@
       "refIds": [
         "bar:firewood-madrid"
       ],
-      "detectedAt": "2026-12-21T16:35:18.962Z"
+      "detectedAt": "2026-12-24T14:37:38.472Z"
     },
     {
       "url": "https://www.misterbandb.com/gay-guide/spain/madrid/29-sex-clubs",
@@ -58,7 +50,7 @@
       "refIds": [
         "bar:secrets-madrid"
       ],
-      "detectedAt": "2026-12-21T16:35:20.132Z"
+      "detectedAt": "2026-12-24T14:37:39.545Z"
     },
     {
       "url": "https://saunapuertadetoledo.com/",
@@ -66,7 +58,7 @@
       "refIds": [
         "bar:sauna-puerta-de-toledo-madrid"
       ],
-      "detectedAt": "2026-12-21T16:35:21.180Z"
+      "detectedAt": "2026-12-24T14:37:41.102Z"
     }
   ],
   "errors": [
@@ -79,23 +71,6 @@
       ]
     },
     {
-      "url": "https://madbear.org/en/madbear-madrid",
-      "label": "Mad Bear Madrid",
-      "error": "TypeError: fetch failed",
-      "refIds": [
-        "evento:mad-bear-madrid-2026"
-      ]
-    },
-    {
-      "url": "https://www.instagram.com/sleazymadrid/",
-      "label": "Sleazy Madrid (edición 25 aniversario)",
-      "error": "Error: HTTP 429",
-      "refIds": [
-        "evento:sleazy-madrid-2026-spring",
-        "evento:sleazy-madrid-2026-winter"
-      ]
-    },
-    {
       "url": "https://www.gaytravel4u.com/event/daddyland-madrid/",
       "label": "Daddyland Madrid",
       "error": "Error: HTTP 404",
@@ -105,27 +80,19 @@
       ]
     },
     {
+      "url": "https://madridorgullo.com/",
+      "label": "MADO — Madrid Orgullo",
+      "error": "TypeError: fetch failed",
+      "refIds": [
+        "evento:mado-madrid-2026"
+      ]
+    },
+    {
       "url": "https://www.travelgay.com/event/maspalomas-fetish-week",
       "label": "Maspalomas Fetish Pride",
       "error": "Error: HTTP 403",
       "refIds": [
         "evento:maspalomas-fetish-pride-2026"
-      ]
-    },
-    {
-      "url": "https://madbear.org/en/madbear-beach-torremolinos",
-      "label": "Mad.Bear Beach Torremolinos",
-      "error": "TypeError: fetch failed",
-      "refIds": [
-        "evento:madbear-beach-torremolinos-2026"
-      ]
-    },
-    {
-      "url": "https://madbear.org/en/valencia",
-      "label": "Mad.Bear Valencia",
-      "error": "TypeError: fetch failed",
-      "refIds": [
-        "evento:madbear-valencia-2026"
       ]
     },
     {
